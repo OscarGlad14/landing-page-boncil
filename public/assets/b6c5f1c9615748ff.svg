@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="53.2932" height="61.4922" viewBox="0 0 53.2932 61.4922" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Pin tujuan" filter="url(#filter0_d_0_137)">
+<path id="Vector" d="M26.6466 47.144C25.0068 47.144 23.367 44.6843 21.7272 42.2246C15.1681 35.6655 11.0686 30.7461 11.0686 23.367C11.0686 19.2355 12.7098 15.2732 15.6313 12.3517C18.5527 9.43026 22.5151 7.78901 26.6466 7.78901C30.7782 7.78901 34.7405 9.43026 37.6619 12.3517C40.5834 15.2732 42.2246 19.2355 42.2246 23.367C42.2246 30.7461 38.1252 35.6655 31.566 42.2246C29.9262 44.6843 28.2864 47.144 26.6466 47.144Z" fill="#2877F1" stroke-width="2.45969" stroke="white"/>
+<path id="Vector_2" d="M26.6466 28.2864C29.3635 28.2864 31.5659 26.0839 31.5659 23.367C31.5659 20.6501 29.3635 18.4476 26.6466 18.4476C23.9297 18.4476 21.7272 20.6501 21.7272 23.367C21.7272 26.0839 23.9297 28.2864 26.6466 28.2864Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d_0_137" x="-2.86964" y="-1.22981" width="59.0325" height="64.7718" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="3.27958"/>
+<feGaussianBlur stdDeviation="4.91938"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.137255 0 0 0 0 0.231373 0 0 0 0 0.372549 0 0 0 0.17 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_137"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_137" result="shape"/>
+</filter>
+</defs>
+</svg>

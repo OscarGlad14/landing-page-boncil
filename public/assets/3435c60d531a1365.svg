@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="54.1131" height="54.1131" viewBox="0 0 54.1131 54.1131" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Kompas" filter="url(#filter0_d_0_61)">
+<path id="Vector" d="M27.0566 40.9948C36.5657 40.9948 44.2744 33.2861 44.2744 23.777C44.2744 14.2678 36.5657 6.55917 27.0566 6.55917C17.5474 6.55917 9.83875 14.2678 9.83875 23.777C9.83875 33.2861 17.5474 40.9948 27.0566 40.9948Z" fill="white"/>
+<path id="Vector_2" d="M31.156 14.7581L29.5162 27.8764L24.5968 22.957L18.0377 20.4973L31.156 14.7581Z" fill="#2877F1"/>
+<path id="Vector_3" d="M29.5163 27.8764L24.5969 22.957L31.1561 14.7581L29.5163 27.8764Z" fill="#87B5FF"/>
+</g>
+<defs>
+<filter id="filter0_d_0_61" x="-0.819876" y="-0.819856" width="55.7529" height="55.7529" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="3.27958"/>
+<feGaussianBlur stdDeviation="4.91938"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.137255 0 0 0 0 0.231373 0 0 0 0 0.372549 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_61"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_61" result="shape"/>
+</filter>
+</defs>
+</svg>
