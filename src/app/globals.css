@@ -120,3 +120,7 @@ body {
 .animate-float-slow {
   animation: floatSlow 5s ease-in-out infinite;
 }
+
+html {
+  scroll-behavior: smooth;
+}

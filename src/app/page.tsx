@@ -101,9 +101,9 @@ export default function PageFinal() {
   }, []);
 
   return (
-    <main className="bg-white min-h-[2869px] w-full overflow-x-hidden">
+    <main className="bg-white min-h-[3790px] w-full overflow-x-hidden">
       <div
-        className="bg-white relative mx-auto h-[2869px] w-[1440px]"
+        className="bg-white relative mx-auto h-[3790px] w-[1440px]"
         data-name="Page Final"
         data-node-id="30:203"
       >
@@ -197,11 +197,10 @@ export default function PageFinal() {
 
           {/* Hero Subtitle */}
           <p
-            className="-translate-x-1/2 absolute font-normal h-[67px] leading-[28px] left-[calc(50%+0.5px)] text-[16px] text-black text-center top-[288px] w-[557px] animate-fade-in-up [animation-delay:450ms]"
+            className="-translate-x-1/2 absolute font-normal h-[67px] leading-[28px] left-[calc(50%+0.5px)] text-[18px] text-black text-center top-[288px] w-[557px] animate-fade-in-up [animation-delay:450ms]"
             data-node-id="32:826"
           >
-            Platform berbagi tumpangan motor antarmahasiswa UI. Patungan bensin
-            hemat dan nikmati perjalanan aman yang terverifikasi SSO UI.
+            Platform berbagi tumpangan motor antarmahasiswa UI. Bayar lebih murah dan nikmati perjalanan aman yang terverifikasi SSO UI.
           </p>
 
           {/* Hero CTA Buttons */}
@@ -490,9 +489,10 @@ export default function PageFinal() {
         </section>
 
         {/* Manfaat Section */}
-        <section id="manfaat">
+        <section>
           <div
-            className="absolute flex flex-col gap-[8px] items-center leading-[0] left-[80px] text-center top-[1032px] w-[1280px]"
+            id="manfaat"
+            className="absolute flex flex-col gap-[8px] items-center leading-[0] left-[80px] text-center top-[1032px] w-[1280px] scroll-mt-[96px]"
             data-node-id="32:1199"
           >
             <h2
@@ -529,7 +529,7 @@ export default function PageFinal() {
             style={{ backgroundImage: CARD_GRADIENT }}
           />
           <div
-            className="-translate-y-1/2 absolute flex flex-col font-medium justify-center leading-[0] left-[98px] text-[#08092a] text-[16px] top-[1216px] whitespace-nowrap"
+            className="-translate-y-1/2 absolute flex flex-col font-medium items-center justify-center leading-[0] left-[80px] w-[620px] text-center text-[#08092a] text-[16px] top-[1216px] whitespace-nowrap"
             data-node-id="32:1201"
           >
             <p className="leading-[normal]">Untuk Penumpang</p>
@@ -545,7 +545,7 @@ export default function PageFinal() {
               Hemat ongkos, jadwal tetap aman
             </h3>
             <p
-              className="font-medium leading-[normal] relative shrink-0 text-[#3d3d3d] text-[14px] w-[559px]"
+              className="font-medium leading-[normal] relative shrink-0 text-[#3d3d3d] text-[14px] w-[400px]"
               data-node-id="32:1279"
             >
               Cari teman searah yang sudah terverifikasi SSO UI dan cukup
@@ -724,7 +724,7 @@ export default function PageFinal() {
             data-node-id="32:1206"
           />
           <div
-            className="-translate-y-1/2 absolute flex flex-col font-medium justify-center leading-[0] left-[768px] text-[#08092a] text-[16px] top-[1216px] whitespace-nowrap"
+            className="-translate-y-1/2 absolute flex flex-col font-medium items-center justify-center leading-[0] left-[740px] w-[620px] text-center text-[#08092a] text-[16px] top-[1216px] whitespace-nowrap"
             data-node-id="32:1208"
           >
             <p className="leading-[normal]">Untuk Pengendara</p>
@@ -893,10 +893,10 @@ export default function PageFinal() {
               className="font-semibold leading-[43px] relative shrink-0 text-[#08092a] text-[28px] tracking-[-1.2px] w-full"
               data-node-id="32:1278"
             >
-              Dapat uang tambahan
+              Sambil jalan dapat uang tambahan
             </h3>
             <p
-              className="font-medium leading-normal relative shrink-0 text-[#3d3d3d] text-[14px] w-full"
+              className="font-medium leading-normal relative shrink-0 text-[#3d3d3d] text-[14px] w-[400px]"
               data-node-id="32:1281"
             >
               Dapatkan uang tambahan dengan menawarkan kursi kosongmu untuk
@@ -973,24 +973,154 @@ export default function PageFinal() {
           </p>
         </section>
 
+        {/* Fitur Section */}
+        <section id="fitur" className="contents">
+          <div
+            className="absolute flex flex-col gap-[8px] items-start left-[80px] top-[1833px] w-[660px]"
+            data-node-id="61:369"
+          >
+            <h2 className="font-semibold text-[32px] leading-[39px] tracking-[-1.3px] text-[#08092a] w-full">
+              Fitur yang Bikin Perjalanan Makin Tenang
+            </h2>
+            <p className="font-medium text-[16px] leading-normal text-[#3d3d3d] w-full">
+              Atur kenyamanan perjalananmu dan jadwalkan tebengan rutin sesuai jadwal kuliahmu.
+            </p>
+          </div>
+
+          {/* Left Card: Langganan Rute Rutin */}
+          <div
+            className="absolute h-[400px] left-[80px] rounded-[32px] top-[1940px] w-[620px]"
+            style={{ backgroundImage: CARD_GRADIENT }}
+            data-node-id="61:371"
+          >
+            <h3 className="absolute font-semibold leading-[43px] left-[28px] text-[#08092a] text-[28px] top-[28px] tracking-[-1.2px] w-[572px]">
+              Langganan Rute Rutin
+            </h3>
+
+            {/* Repeat order kamu (J3d) */}
+            <div className="absolute bg-white flex flex-col gap-[7.725px] items-start left-[124.66px] overflow-clip px-[20.9px] py-[16.72px] rounded-[12.54px] shadow-[0px_4px_15px_0px_#00000014] top-[89.54px] w-[340.85px]">
+              <p className="font-semibold text-[15.449px] text-[#08092a] whitespace-nowrap">
+                Repeat order kamu
+              </p>
+              <div className="bg-white border-[0.966px] border-[#ccc] border-solid flex flex-col gap-[9.656px] items-start p-[11.587px] rounded-[11.587px] w-full">
+                <div className="flex gap-[9.656px] items-center w-full">
+                  <div className="bg-[#fef7e6] flex items-center justify-center rounded-[17.38px] shrink-0 size-[34.761px]">
+                    <p className="font-semibold text-[11.587px] text-[#876200]">RP</p>
+                  </div>
+                  <div className="flex flex-1 flex-col gap-[1.931px] min-w-0">
+                    <p className="font-semibold text-[13.518px] text-[#08092a] whitespace-nowrap">
+                      Raka Pratama
+                    </p>
+                    <p className="text-[10.621px] text-[#919191] truncate">
+                      Kukusan Teknik → Fasilkom Gedung Lama
+                    </p>
+                  </div>
+                  <div className="bg-[#e7e8ef] px-[7.725px] py-[2.897px] rounded-full shrink-0">
+                    <p className="font-semibold text-[9.656px] text-[#131663]">Aktif</p>
+                  </div>
+                </div>
+                <div className="flex gap-[3.862px] items-center w-full">
+                  <div className="bg-[#131663] flex items-center justify-center rounded-[12.553px] size-[25.105px]">
+                    <p className="font-semibold text-[8.69px] text-white">Sen</p>
+                  </div>
+                  <div className="bg-[#131663] flex items-center justify-center rounded-[12.553px] size-[25.105px]">
+                    <p className="font-semibold text-[8.69px] text-white">Sel</p>
+                  </div>
+                  <div className="bg-[#ddd] flex items-center justify-center rounded-[12.553px] size-[25.105px]">
+                    <p className="font-semibold text-[8.69px] text-[#919191]">Rab</p>
+                  </div>
+                  <div className="bg-[#ddd] flex items-center justify-center rounded-[12.553px] size-[25.105px]">
+                    <p className="font-semibold text-[8.69px] text-[#919191]">Kam</p>
+                  </div>
+                  <div className="bg-[#ddd] flex items-center justify-center rounded-[12.553px] size-[25.105px]">
+                    <p className="font-semibold text-[8.69px] text-[#919191]">Jum</p>
+                  </div>
+                  <div className="flex-1" />
+                  <p className="font-semibold text-[13.518px] text-[#08092a]">07.30</p>
+                </div>
+                <div className="bg-[#ddd] h-[5.793px] overflow-clip rounded-full w-full relative">
+                  <div className="bg-[#f6b300] h-[5.793px] rounded-full w-[79.178px]" />
+                </div>
+                <div className="flex items-center justify-between text-[10.621px] text-[#919191] w-full">
+                  <p>1 dari 4 perjalanan selesai</p>
+                  <p>s.d. 1 Des 2026</p>
+                </div>
+              </div>
+            </div>
+
+            <p className="absolute font-medium leading-normal left-[28px] text-[#3d3d3d] text-[14px] top-[312px] w-[559px]">
+              Sudah cocok dengan rute dan jadwal teman kampusmu? Kamu bisa langsung jadwalkan perjalanan secara rutin untuk hari-hari berikutnya
+            </p>
+          </div>
+
+          {/* Right Card: Pilih Preferensi Gender Pengendara */}
+          <div
+            className="absolute h-[400px] left-[740px] rounded-[32px] top-[1940px] w-[620px]"
+            style={{ backgroundImage: CARD_GRADIENT }}
+            data-node-id="61:372"
+          >
+            <h3 className="absolute font-semibold leading-[43px] left-[28px] text-[#08092a] text-[28px] top-[28px] tracking-[-1.2px] w-[572px]">
+              Pilih Preferensi Gender Pengendara
+            </h3>
+
+            {/* Nebeng • Spot Order (preferensi gender) */}
+            <div className="absolute bg-white flex flex-col gap-[13.86px] h-[216.81px] items-start left-[113.31px] overflow-clip px-[19.8px] py-[15.84px] rounded-[13.2px] shadow-[0px_4px_15px_0px_#00000014] top-[88.15px] w-[389.07px]">
+              <p className="font-semibold text-[13.86px] text-[#08092a] whitespace-nowrap">
+                Preferensi Gender Pengendara
+              </p>
+              <p className="text-[11.88px] text-[#676767] leading-normal">
+                Hanya dipakai untuk pencocokan, tidak ditampilkan ke pengguna lain.
+              </p>
+              <div className="flex gap-[9.9px] items-start w-full">
+                <div className="bg-white border-[0.99px] border-[#ddd] border-solid flex flex-1 flex-col gap-[7.92px] items-center px-[7.92px] py-[13.86px] rounded-[11.88px]">
+                  <div className="h-[52.54px] relative w-[46.332px] overflow-hidden">
+                    <img
+                      alt="Laki-laki"
+                      className="absolute h-[149.66%] left-0 max-w-none top-[-23.29%] w-[198.83%]"
+                      src="/assets/3f2d8371d97c3c8f.png"
+                    />
+                  </div>
+                  <p className="font-semibold text-[13.86px] text-[#08092a] whitespace-nowrap">
+                    Laki-laki
+                  </p>
+                </div>
+                <div className="bg-[#e7e8ef] border-[1.485px] border-[#131663] border-solid flex flex-1 flex-col gap-[7.92px] items-center px-[7.92px] py-[13.86px] rounded-[11.88px]">
+                  <div className="h-[52.54px] relative w-[46.332px] overflow-hidden -scale-y-100 rotate-180">
+                    <img
+                      alt="Perempuan"
+                      className="absolute h-[149.66%] left-[-100.58%] max-w-none top-[-24%] w-[198.83%]"
+                      src="/assets/3f2d8371d97c3c8f.png"
+                    />
+                  </div>
+                  <p className="font-semibold text-[13.86px] text-[#08092a] whitespace-nowrap">
+                    Perempuan
+                  </p>
+                </div>
+                <div className="bg-white border-[0.99px] border-[#ddd] border-solid flex flex-1 flex-col gap-[7.92px] items-center px-[7.92px] py-[13.86px] rounded-[11.88px]">
+                  <div className="flex h-[52.47px] items-center justify-center w-[46.53px]">
+                    <img alt="Bebas" className="size-[29.7px]" src="/assets/ea91ca699877c5e4.svg" />
+                  </div>
+                  <p className="font-semibold text-[13.86px] text-[#08092a] whitespace-nowrap">
+                    Bebas
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <p className="absolute font-medium leading-normal left-[28px] text-[#3d3d3d] text-[14px] top-[324px] w-[559px]">
+              Atur preferensi perjalanan sesuai kenyamananmu agar berangkat dan pulang kampus terasa lebih tenang.
+            </p>
+          </div>
+        </section>
+
         {/* Cara Kerja Section */}
         <section
           id="cara-kerja"
-          className="absolute left-[80px] right-[80px] top-[1821px]"
+          className="absolute left-[80px] right-[80px] top-[2460px] scroll-mt-[96px]"
         >
           <div className="flex items-center gap-[10px] mb-[32px]">
             <h2 className="font-semibold text-[36px] tracking-[-1.3px] text-[#08092a] leading-[48px] flex items-center gap-[10px]">
-              <span>Bagaimana</span>
-              <span className="inline-block h-[30px] relative w-[108px]">
-                <span className="absolute inset-0 overflow-hidden pointer-events-none">
-                  <img
-                    alt="BonCil"
-                    className="absolute h-[220%] left-[-8.73%] max-w-none top-[-60.81%] w-[117.56%]"
-                    src={imgImage261}
-                  />
-                </span>
-              </span>
-              <span>bekerja?</span>
+              <span>Mulai Perjalanan dengan 3 Langkah</span>
             </h2>
           </div>
 
@@ -1478,9 +1608,150 @@ export default function PageFinal() {
           </div>
         </section>
 
+        {/* CTA Banner */}
+        <section
+          id="cta-banner"
+          className="absolute left-1/2 -translate-x-1/2 top-[3030px] w-screen h-[547px] bg-[#e7e8ef] overflow-hidden"
+          data-node-id="65:1882"
+        >
+          <div className="relative mx-auto w-[1440px] h-full">
+          {/* Glow / Ellipse */}
+          <div className="absolute flex h-[746.347px] items-center justify-center left-[584px] top-[138px] w-[988.372px] pointer-events-none">
+            <div className="flex-none rotate-[-9.99deg]">
+              <div className="h-[599.682px] relative w-[897.967px]">
+                <img alt="" className="block max-w-none size-full" src="/assets/3ca15b88dab44c17.svg" />
+              </div>
+            </div>
+          </div>
+
+          {/* Left Copy & Button */}
+          <div className="absolute left-[80px] top-[100px] flex flex-col items-start">
+            <h2 className="font-semibold text-[40px] leading-[1.2] tracking-[-1.5px] text-[#08092a] w-[521px]">
+              Siap berangkat ngampus dengan lebih murah dan nyaman?
+            </h2>
+            <p className="font-medium text-[20px] leading-[1.6] text-[#3d3d3d] w-[460px] mt-[20px]">
+              Cari tebengan searah atau tawarkan kursi kosongmu sekarang.
+            </p>
+            <div className="mt-[32px]">
+              <Button label="Download Boncil" rightIcon={imgAkarIconsDownload} type="Primary" />
+            </div>
+          </div>
+
+          {/* iPhone Mockup */}
+          <div
+            className="-translate-x-1/2 -translate-y-1/2 absolute drop-shadow-[0px_6px_16px_#00000033] h-[647.447px] left-[calc(50%+325.11px)] top-[calc(50%+113.22px)] w-[314.215px]"
+            data-node-id="65:1883"
+          >
+            <div className="absolute inset-[0_1.22%_0.68%_1.32%] bg-[#141414] rounded-[46px] border-[3px] border-[#2b2b2b] shadow-inner" />
+            <div className="absolute inset-[1.79%_4.9%_3.11%_5.19%] rounded-[34px] overflow-hidden bg-white">
+              <img
+                alt="BonCil App"
+                className="w-full h-full object-contain pointer-events-none"
+                src="/assets/7f3dabbcc14df78c.png"
+              />
+            </div>
+          </div>
+
+          {/* Floating Card: Perjalanan Selesai */}
+          <div
+            className="absolute bg-white h-[172.2px] left-[735px] overflow-clip rounded-[24px] shadow-[0px_4px_12px_0px_#0000001a] top-[155px] w-[235.8px]"
+            data-name="Tawarkan Tebengan - Perjalanan Selesai"
+          >
+            <div className="w-[235.8px] h-[172.2px] relative">
+              <div className="absolute flex flex-col h-[162.6px] items-center justify-between left-0 overflow-clip px-[12px] py-[9.6px] top-[6px] w-[235.8px]">
+                <div className="flex flex-col gap-[9.6px] items-center relative shrink-0 w-full">
+                  <div className="bg-[var(--blue-blue-50)] flex items-center justify-center overflow-clip relative rounded-[21.6px] shrink-0 size-[43.2px]">
+                    <div className="relative shrink-0 size-[21.6px]">
+                      <div className="absolute inset-[8.32%_8.32%_8.35%_8.34%]">
+                        <div className="absolute inset-[-6.67%]">
+                          <img alt="" className="block max-w-none size-full" src={imgGroup4} />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="flex flex-col gap-[2.4px] items-center leading-normal overflow-clip relative shrink-0 text-center w-full whitespace-nowrap">
+                    <p className="font-bold relative shrink-0 text-[12px] text-[#08092a]">
+                      Perjalanan selesai!
+                    </p>
+                    <p className="font-normal relative shrink-0 text-[8.4px] text-[#676767]">
+                      Gimana perjalananmu bareng Dinda?
+                    </p>
+                  </div>
+                  <div className="bg-[#fafafa] flex flex-col items-start overflow-clip p-[8.4px] relative rounded-[7.2px] shrink-0 w-full">
+                    <div className="flex gap-[7.2px] items-center overflow-clip relative shrink-0 w-full">
+                      <div className="flex items-center justify-center overflow-clip relative rounded-[13.2px] shrink-0 size-[26.4px]">
+                        <img
+                          alt=""
+                          className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[13.2px] size-full"
+                          src={imgAvatar}
+                        />
+                        <div className="h-[26px] relative rounded-[8px] shrink-0 w-[27px]">
+                          <img
+                            alt="Dinda Ayu"
+                            className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full"
+                            src={imgAvatarImage}
+                          />
+                        </div>
+                      </div>
+                      <div className="flex flex-[1_0_0] flex-col gap-[1.2px] items-start leading-normal min-w-px overflow-clip relative">
+                        <p className="font-semibold relative shrink-0 text-[8.4px] text-[#08092a] whitespace-nowrap">
+                          Dinda Ayu
+                        </p>
+                        <p className="font-normal min-w-full relative shrink-0 text-[7.2px] text-[#676767] w-[min-content]">
+                          Kukusan Teknik → Fasilkom UI
+                        </p>
+                      </div>
+                      <p className="font-semibold leading-normal relative shrink-0 text-[8.4px] text-[#08092a] whitespace-nowrap">
+                        Rp11.000
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Floating Card: Repeat Order */}
+          <div className="absolute bg-white flex flex-col gap-[8px] left-[1095px] p-[16px] rounded-[16px] shadow-[0px_4px_15px_0px_#00000014] top-[325px] w-[260px]">
+            <div className="flex items-center justify-between">
+              <p className="font-semibold text-[12px] text-[#08092a]">Repeat order kamu</p>
+              <span className="bg-[#e7e8ef] px-[8px] py-[2.5px] rounded-full text-[8.5px] font-semibold text-[#131663]">
+                Aktif
+              </span>
+            </div>
+            <div className="flex items-center gap-[5px]">
+              <span className="bg-[#131663] text-white text-[7.5px] font-semibold size-[20px] rounded-full flex items-center justify-center">
+                Sen
+              </span>
+              <span className="bg-[#131663] text-white text-[7.5px] font-semibold size-[20px] rounded-full flex items-center justify-center">
+                Sel
+              </span>
+              <span className="bg-[#ddd] text-[#919191] text-[7.5px] font-semibold size-[20px] rounded-full flex items-center justify-center">
+                Rab
+              </span>
+              <span className="bg-[#ddd] text-[#919191] text-[7.5px] font-semibold size-[20px] rounded-full flex items-center justify-center">
+                Kam
+              </span>
+              <span className="bg-[#ddd] text-[#919191] text-[7.5px] font-semibold size-[20px] rounded-full flex items-center justify-center">
+                Jum
+              </span>
+              <span className="flex-1" />
+              <span className="font-semibold text-[10.5px] text-[#08092a]">07.30</span>
+            </div>
+            <div className="bg-[#ddd] h-[4.5px] rounded-full w-full overflow-hidden">
+              <div className="bg-[#f6b300] h-full rounded-full w-[64px]" />
+            </div>
+            <div className="flex items-center justify-between text-[8px] text-[#919191]">
+              <span>1 dari 4 perjalanan selesai</span>
+              <span>s.d. 1 Des 2026</span>
+            </div>
+          </div>
+          </div>
+        </section>
+
         {/* Footer */}
         <footer
-          className="absolute bottom-0 left-0 right-0 bg-white border-t border-[#ddd] flex flex-col gap-[20px] items-center justify-center px-[80px] py-[40px]"
+          className="absolute bottom-0 left-0 right-0 bg-white flex flex-col gap-[20px] items-center justify-center px-[80px] py-[40px]"
           data-node-id="40:2329"
         >
           <div className="flex items-center justify-between w-full">
