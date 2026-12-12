@@ -179,3 +179,39 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal],
+  [data-reveal-trigger],
+  [data-node-id="61:371"],
+  [data-node-id="61:372"],
+  [data-node-id="32:1199"],
+  [data-node-id="32:1991"],
+  [data-node-id="32:2273"],
+  [data-node-id="32:2294"],
+  [data-node-id="32:1206"],
+  [data-node-id="32:1208"],
+  [data-node-id="32:1992"] {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+
+  [data-reveal].is-revealed,
+  [data-reveal-trigger].is-revealed,
+  [data-node-id="61:371"].is-revealed,
+  [data-node-id="61:372"].is-revealed,
+  [data-node-id="32:1199"].is-revealed,
+  [data-node-id="32:1991"].is-revealed,
+  [data-node-id="32:2273"].is-revealed,
+  [data-node-id="32:2294"].is-revealed,
+  [data-node-id="32:1206"].is-revealed,
+  [data-node-id="32:1208"].is-revealed,
+  [data-node-id="32:1992"].is-revealed {
+    opacity: 1;
+    transform: translateY(0);
+    will-change: auto;
+  }
+}

@@ -144,6 +144,31 @@ export default function PageFinal() {
     };
   }, []);
 
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const triggers = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal-trigger], [data-reveal]"));
+    const revealIds: Record<string, string[]> = {
+      manfaat: ["32:1199", "32:1991", "32:2273", "32:2294", "32:1206", "32:1208", "32:1992"],
+      fitur: ["61:369", "61:371", "61:372"],
+    };
+    const revealAtTrigger = (trigger: HTMLElement) => {
+      trigger.classList.add("is-revealed");
+      const group = trigger.dataset.revealTrigger;
+      revealIds[group ?? ""]?.forEach((nodeId) => {
+        document.querySelectorAll<HTMLElement>(`[data-node-id="${nodeId}"]`).forEach((node) => node.classList.add("is-revealed"));
+      });
+    };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        revealAtTrigger(entry.target as HTMLElement);
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0, rootMargin: "-12% 0px -35% 0px" });
+    triggers.forEach((trigger) => observer.observe(trigger));
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <main className="bg-white min-h-screen lg:min-h-[3790px] w-full overflow-x-hidden">
       {/* Mobile Layout (< 1024px) */}
@@ -259,7 +284,7 @@ export default function PageFinal() {
         </section>
 
         {/* Mobile Manfaat (Stacked Full Width) */}
-        <section id="manfaat-mobile" className="px-[20px] py-[32px] flex flex-col gap-[20px] scroll-mt-[72px]">
+        <section id="manfaat-mobile" data-reveal className="px-[20px] py-[32px] flex flex-col gap-[20px] scroll-mt-[72px]">
           <div className="text-center flex flex-col gap-[8px]">
             <h2 className="font-semibold text-[26px] leading-[1.25] tracking-[-0.8px] text-[#08092a]">
               Perjalanan Mudah dan Murah
@@ -316,7 +341,7 @@ export default function PageFinal() {
         </section>
 
         {/* Mobile Fitur (Stacked Full Width) */}
-        <section className="px-[20px] py-[32px] flex flex-col gap-[20px]">
+        <section data-reveal className="px-[20px] py-[32px] flex flex-col gap-[20px]">
           <div className="flex flex-col gap-[8px]">
             <h2 className="font-semibold text-[26px] leading-[1.25] tracking-[-0.8px] text-[#08092a]">
               Fitur yang Bikin Perjalanan Makin Tenang
@@ -376,7 +401,7 @@ export default function PageFinal() {
         </section>
 
         {/* Mobile Cara Kerja (Horizontal Scroll Cards) */}
-        <section id="cara-kerja-mobile" className="px-[20px] py-[32px] scroll-mt-[72px]">
+        <section id="cara-kerja-mobile" data-reveal className="px-[20px] py-[32px] scroll-mt-[72px]">
           <h2 className="font-semibold text-[26px] leading-[1.25] tracking-[-0.8px] text-[#08092a] mb-[16px]">
             Bagaimana BonCil bekerja?
           </h2>
@@ -586,7 +611,7 @@ export default function PageFinal() {
         </section>
 
         {/* Mobile CTA Banner */}
-        <section id="cta-banner-mobile" className="bg-[#e7e8ef] px-[20px] py-[40px] flex flex-col items-center text-center gap-[20px]">
+        <section id="cta-banner-mobile" data-reveal className="bg-[#e7e8ef] px-[20px] py-[40px] flex flex-col items-center text-center gap-[20px]">
           <h2 className="font-semibold text-[28px] leading-[1.2] tracking-[-0.8px] text-[#08092a]">
             Siap berangkat ngampus dengan lebih murah dan nyaman?
           </h2>
@@ -1019,6 +1044,7 @@ export default function PageFinal() {
         <section>
           <div
             id="manfaat"
+            data-reveal-trigger="manfaat"
             className="absolute flex flex-col gap-[8px] items-center leading-[0] left-[80px] text-center top-[1032px] w-[1280px] scroll-mt-[96px]"
             data-node-id="32:1199"
           >
@@ -1504,6 +1530,7 @@ export default function PageFinal() {
         <section id="fitur" className="contents">
           <div
             className="absolute flex flex-col gap-[8px] items-start left-[80px] top-[1833px] w-[660px]"
+            data-reveal-trigger="fitur"
             data-node-id="61:369"
           >
             <h2 className="font-semibold text-[32px] leading-[39px] tracking-[-1.3px] text-[#08092a] w-full">
@@ -1643,6 +1670,7 @@ export default function PageFinal() {
         {/* Cara Kerja Section */}
         <section
           id="cara-kerja"
+          data-reveal
           className="absolute left-[80px] right-[80px] top-[2460px] scroll-mt-[96px]"
         >
           <div className="flex items-center gap-[10px] mb-[32px]">
@@ -2138,6 +2166,7 @@ export default function PageFinal() {
         {/* CTA Banner */}
         <section
           id="cta-banner"
+          data-reveal
           className="absolute left-1/2 -translate-x-1/2 top-[3030px] w-screen h-[547px] bg-[#e7e8ef] overflow-hidden"
           data-node-id="65:1882"
         >
