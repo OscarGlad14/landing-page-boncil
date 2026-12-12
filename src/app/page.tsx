@@ -271,7 +271,7 @@ export default function PageFinal() {
 
           {/* Card 1: Untuk Penumpang */}
           <div
-            className="w-full rounded-[24px] p-[20px] flex flex-col gap-[12px] shadow-[0px_6px_12px_0px_#0000000f]"
+            className="micro-card w-full rounded-[24px] p-[20px] flex flex-col gap-[12px] shadow-[0px_6px_12px_0px_#0000000f]"
             style={{ backgroundImage: CARD_GRADIENT }}
           >
             <p className="font-medium text-[14px] text-[#08092a] text-center">Untuk Penumpang</p>
@@ -292,7 +292,7 @@ export default function PageFinal() {
 
           {/* Card 2: Untuk Pengendara */}
           <div
-            className="w-full rounded-[24px] p-[20px] flex flex-col gap-[12px] shadow-[0px_6px_12px_0px_#0000000f]"
+            className="micro-card w-full rounded-[24px] p-[20px] flex flex-col gap-[12px] shadow-[0px_6px_12px_0px_#0000000f]"
             style={{ backgroundImage: CARD_GRADIENT }}
           >
             <p className="font-medium text-[14px] text-[#08092a] text-center">Untuk Pengendara</p>
@@ -408,7 +408,7 @@ export default function PageFinal() {
           <div className="overflow-x-auto -mx-[20px] px-[20px] pb-[8px]">
             {activeTab === "penumpang" ? (
               <div className="flex gap-[16px] w-max">
-                <div className="relative rounded-[20px] bg-[#fafafa] w-[320px] h-[300px] shrink-0 overflow-hidden">
+                <div className="micro-card relative rounded-[20px] bg-[#fafafa] w-[320px] h-[300px] shrink-0 overflow-hidden">
                   <div className="absolute flex gap-[20px] items-start left-[19.51px] top-[20px] w-[272.195px]">
                     <div className="bg-white flex flex-col items-center justify-center px-[12px] py-[4px] rounded-[100px] shrink-0 w-[25px]">
                       <p className="font-medium text-[16px] text-black leading-normal">1</p>
@@ -1082,7 +1082,7 @@ export default function PageFinal() {
 
           {/* Rencana Tebengan Card */}
           <div
-            className="absolute bg-[var(--blue-blue-50)] flex flex-col gap-[14.52px] items-start left-[98px] overflow-clip px-[19.36px] py-[14.52px] rounded-[14.52px] shadow-[0px_4px_8px_0px_#0000001a] top-[1394px] w-[427.13px]"
+            className="absolute bg-[var(--blue-blue-50)] flex flex-col gap-[14.52px] items-start left-[120px] overflow-clip px-[19.36px] py-[14.52px] rounded-[14.52px] shadow-[0px_4px_8px_0px_#0000001a] top-[1394px] w-[427.13px]"
             data-name="Rencana tebengan"
             data-node-id="32:2273"
           >
@@ -1218,7 +1218,7 @@ export default function PageFinal() {
 
           {/* Info Toast */}
           <div
-            className="absolute bg-[#fef7e6] flex gap-[9.68px] items-start left-[250px] overflow-clip px-[19.36px] py-[9.68px] rounded-[14.52px] shadow-[0px_4px_8px_0px_#0000001a] top-[1532px] w-[427.13px]"
+            className="absolute bg-[#fef7e6] flex gap-[9.68px] items-start left-[210px] overflow-clip px-[19.36px] py-[9.68px] rounded-[14.52px] shadow-[0px_4px_8px_0px_#0000001a] top-[1532px] w-[427.13px]"
             data-name="Frame"
             data-node-id="32:2294"
           >
@@ -1660,7 +1660,7 @@ export default function PageFinal() {
                 className={`cursor-pointer flex items-center gap-[10px] px-[16px] py-[12px] rounded-[12px] text-[16px] leading-normal transition-colors ${
                   activeTab === "penumpang"
                     ? "bg-[#f4f4f4] border-2 border-[#eeeef1] font-semibold text-[#3d3d3d]"
-                    : "bg-transparent border-2 border-transparent font-normal text-[#676767] hover:text-[#3d3d3d]"
+                    : "bg-transparent border-2 border-transparent font-normal text-[#676767] hover:bg-[#f8f8f8] hover:text-[#3d3d3d]"
                 }`}
               >
                 <span className="size-[16px] flex items-center justify-center shrink-0">
@@ -1681,7 +1681,7 @@ export default function PageFinal() {
                 className={`cursor-pointer flex items-center gap-[10px] px-[16px] py-[12px] rounded-[12px] text-[16px] leading-normal transition-colors ${
                   activeTab === "pengendara"
                     ? "bg-[#f4f4f4] border-2 border-[#eeeef1] font-semibold text-[#3d3d3d]"
-                    : "bg-transparent border-2 border-transparent font-normal text-[#676767] hover:text-[#3d3d3d]"
+                    : "bg-transparent border-2 border-transparent font-normal text-[#676767] hover:bg-[#f8f8f8] hover:text-[#3d3d3d]"
                 }`}
               >
                 <span className="size-[16px] flex items-center justify-center shrink-0">

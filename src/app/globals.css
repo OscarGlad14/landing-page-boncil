@@ -75,7 +75,7 @@ body {
     transform: translateY(0px);
   }
   50% {
-    transform: translateY(-4px);
+    transform: translateY(-10px);
   }
 }
 
@@ -118,7 +118,82 @@ body {
 }
 
 .animate-float-slow {
-  animation: floatSlow 5s ease-in-out infinite;
+  animation: floatSlow 3.6s ease-in-out infinite;
+}
+
+.benefit-visual {
+  transform-origin: center;
+  transition: transform 500ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 500ms ease;
+}
+
+.benefit-visual-passenger { transform: rotate(-2deg); }
+.benefit-visual-driver { transform: rotate(2deg); }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  [data-name="Rencana tebengan"] { transform-origin: left center; }
+  [data-name="Frame"]:has(+ [data-node-id="32:2295"]) { transform-origin: right center; }
+  [data-name="Rencana tebengan"],
+  [data-name="Panel Beranda"],
+  [data-node-id="32:2294"] {
+    transition: transform 500ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 500ms ease;
+  }
+  [data-node-id="32:1204"]:hover ~ [data-name="Rencana tebengan"] { transform: translate(-8px, -5px) rotate(-2deg); }
+  [data-node-id="32:1204"]:hover ~ [data-node-id="32:2294"] { transform: translate(8px, 6px) rotate(2deg); }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .micro-card {
+    transition: transform 350ms cubic-bezier(0.2, 0.8, 0.2, 1), filter 350ms ease, box-shadow 350ms ease;
+  }
+
+  .micro-card:hover {
+    transform: translateY(-5px);
+    filter: saturate(1.08);
+    box-shadow: 0 14px 30px rgb(19 22 99 / 12%);
+  }
+
+  [data-name="Ride hailing · Hero map"] [data-name="Motor berboncengan"] {
+    cursor: pointer;
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: filter 350ms ease;
+  }
+
+  [data-name="Ride hailing · Hero map"]:has([data-name="Motor berboncengan"]:hover) [data-name="Motor berboncengan"] {
+    filter: saturate(1.2) drop-shadow(0 8px 12px rgb(19 22 99 / 20%));
+  }
+
+  [data-name="Jemput"],
+  [data-name="TUJUAN"] {
+    transition: box-shadow 300ms ease, filter 300ms ease;
+  }
+
+  [data-name="Jemput"]:hover,
+  [data-name="TUJUAN"]:hover {
+    filter: saturate(1.12);
+    box-shadow: 0 10px 26px rgb(19 22 99 / 16%);
+  }
+
+  [data-name="Jemput"]:hover {
+    animation-play-state: paused;
+    transform: translateY(-4px) scale(1.025);
+  }
+
+  [data-name="TUJUAN"]:hover {
+    animation-play-state: paused;
+    transform: translateY(-4px) scale(1.025);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 html {
