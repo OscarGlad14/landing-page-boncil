@@ -153,6 +153,7 @@
 
 .benefits .intro {
   margin-inline: auto;
+  font-size: var(--type-small);
 }
 
 .benefitCards,
@@ -227,6 +228,7 @@
   max-width: min(42ch, calc(100% - 24px));
   margin: 6px auto 0;
   color: var(--body);
+  font-size: var(--type-small);
 }
 
 .benefitArt {
@@ -298,6 +300,7 @@
 .feature p {
   margin-top: 8px;
   color: var(--body);
+  font-size: var(--type-small);
 }
 
 .howItWorks {
@@ -410,7 +413,7 @@
 .stepHeading p {
   grid-column: 1 / -1;
   color: var(--body);
-  font-size: var(--type-small);
+  font-size: 0.8125rem;
 }
 
 .stepPreview {
@@ -429,7 +432,7 @@
 .banner {
   position: relative;
   isolation: isolate;
-  margin-top: 70.4px;
+  margin-top: 104px;
 }
 
 .bannerBackground {
