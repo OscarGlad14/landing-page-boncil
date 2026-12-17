@@ -183,12 +183,12 @@ export default function MobileLanding() {
                 <li className={styles.step} key={title}>
                   <div className={styles.stepHeading}>
                     <span className={styles.stepNumber} aria-hidden="true">{index + 1}</span>
-                    <div>
-                      <h3>{title}</h3>
-                      <p>{description}</p>
-                    </div>
+                    <h3>{title}</h3>
+                    <p>{description}</p>
                   </div>
-                  <Image unoptimized className={styles.stepImage} data-illustration={image} src={`${assets}/${image}.webp`} alt="" width={width} height={height} />
+                  <div className={styles.stepPreview}>
+                    <Image unoptimized src={`${assets}/${image}.webp`} alt="" width={width} height={height} />
+                  </div>
                 </li>
               ))}
             </ol>

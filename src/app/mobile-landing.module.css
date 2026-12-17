@@ -5,7 +5,16 @@
   --blue: #131663;
   --pale-blue: #e7e8ef;
   --outline: #eeeef1;
+  --type-hero: clamp(2rem, 1.75rem + 1vw, 2.5rem);
+  --type-section: 1.5rem;
+  --type-card: 1.125rem;
+  --type-body: 1rem;
+  --type-small: 0.875rem;
+  --type-caption: 0.75rem;
   color: var(--ink);
+  font-size: var(--type-body);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .inset,
@@ -19,10 +28,12 @@
 
 .headerInner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
   min-height: 72px;
+  padding-block: 8px;
 }
 
 .headerLogo {
@@ -36,14 +47,16 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 14px;
+  max-inline-size: 100%;
+  font-size: var(--type-small);
   font-weight: 600;
-  line-height: 18px;
-  white-space: nowrap;
+  line-height: 1.4;
+  text-align: center;
 }
 
 .headerDownload {
-  min-height: 38px;
+  min-height: 44px;
+  padding-block: 8px;
   padding-inline: 26px;
   border-radius: 40px;
   background: var(--pale-blue);
@@ -51,9 +64,9 @@
 }
 
 .download {
-  min-width: 203px;
   min-height: 44px;
   gap: 12px;
+  padding-block: 8px;
   padding-inline: 24px;
   border: 2px solid #424582;
   border-radius: 40px;
@@ -80,13 +93,13 @@
 }
 
 .hero h1 {
-  max-width: 298px;
+  max-width: 19ch;
   color: #0a0c36;
-  font-size: 32px;
-  font-weight: 500;
-  letter-spacing: -1.3px;
-  line-height: 40px;
-  translate: 0.5px;
+  font-size: var(--type-hero);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  text-wrap: balance;
 }
 
 .hero h1 strong {
@@ -95,12 +108,9 @@
 }
 
 .hero p {
-  max-width: 254px;
+  max-width: 42ch;
   margin-top: 20px;
   color: black;
-  font-size: 14px;
-  line-height: 22px;
-  translate: 0.5px;
 }
 
 .hero .download {
@@ -108,7 +118,7 @@
 }
 
 .explore {
-  min-height: 34px;
+  min-height: 44px;
   margin-top: 16px;
   padding-inline: 8px;
   color: var(--blue);
@@ -126,19 +136,23 @@
   text-align: center;
 }
 
-.sectionTitle {
-  font-size: 18px;
+.sectionTitle,
+.bannerCopy h2 {
+  font-size: var(--type-section);
   font-weight: 600;
-  letter-spacing: -1.3px;
-  line-height: 32px;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  text-wrap: balance;
 }
 
 .intro {
-  margin-top: 4px;
+  max-width: 62ch;
+  margin-top: 8px;
   color: var(--body);
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 15px;
+}
+
+.benefits .intro {
+  margin-inline: auto;
 }
 
 .benefitCards,
@@ -178,14 +192,11 @@
 .benefitLabel {
   display: grid;
   min-height: 31.75px;
+  padding: 6px 12px;
   place-items: center;
-  font-size: 10px;
-  font-weight: 500;
-  line-height: 12.6px;
-}
-
-.driverBenefit .benefitLabel {
-  min-height: 31.12px;
+  font-size: var(--type-small);
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .benefitBody {
@@ -205,33 +216,17 @@
 
 .benefit h3,
 .feature h3 {
-  font-size: 16px;
+  font-size: var(--type-card);
   font-weight: 600;
-  letter-spacing: -0.68px;
-  line-height: 24.38px;
-}
-
-.driverBenefit h3 {
-  line-height: 22.57px;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  text-wrap: balance;
 }
 
 .benefitBody > p {
-  max-width: 226.8px;
-  margin: 2.89px auto 0;
-  padding-inline: 2px;
+  max-width: min(42ch, calc(100% - 24px));
+  margin: 6px auto 0;
   color: var(--body);
-  font-size: 10px;
-  font-weight: 500;
-  line-height: 12.6px;
-}
-
-.driverBenefit .benefitBody > p {
-  max-width: 229.54px;
-  margin-top: 2.53px;
-}
-
-.passengerBenefit .benefitBody > p {
-  translate: 2.23px;
 }
 
 .benefitArt {
@@ -286,14 +281,10 @@
   padding-bottom: 30px;
 }
 
-.feature h3 {
-  font-size: 15.88px;
-}
-
 .feature img {
   align-self: center;
   height: auto;
-  margin-top: 4px;
+  margin-top: 8px;
 }
 
 .regularRoute img {
@@ -305,18 +296,15 @@
 }
 
 .feature p {
+  margin-top: 8px;
   color: var(--body);
-  font-size: 7.94px;
-  font-weight: 500;
-  line-height: 10px;
 }
 
 .howItWorks {
-  --step-width: clamp(200px, 57vw, 264px);
+  --step-width: min(clamp(13rem, 57vw, 17rem), calc(100vw - 2 * var(--gutter) - 24px));
   margin-top: 92.2px;
 }
 
-.guidePicker,
 .guideScroller {
   overflow-x: auto;
   scrollbar-width: none;
@@ -329,23 +317,29 @@
 }
 
 .guideButtons {
-  display: flex;
-  width: max-content;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+  gap: 4px;
+  width: min(100%, 24rem);
 }
 
 .guideButtons button {
   display: flex;
-  flex: none;
+  min-width: 0;
   align-items: center;
-  gap: 10px;
-  min-height: 41px;
-  padding-inline: 8px;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 8px;
   border-radius: 12px;
   color: #676767;
   cursor: pointer;
-  font-size: 14px;
-  line-height: 21px;
-  white-space: nowrap;
+  font-size: var(--type-small);
+  line-height: 1.4;
+  text-align: left;
+}
+
+.guideButtons img {
+  flex: none;
 }
 
 .guideButtons button[aria-selected="true"] {
@@ -376,8 +370,9 @@
 }
 
 .step {
-  position: relative;
+  display: flex;
   flex: 1 0 var(--step-width);
+  flex-direction: column;
   width: var(--step-width);
   min-height: 210px;
   overflow: hidden;
@@ -386,96 +381,49 @@
 }
 
 .stepHeading {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  gap: 14px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 8px;
   align-items: flex-start;
-  padding: 14px 5px 0 13.66px;
+  padding: 12px 12px 0;
 }
 
 .stepNumber {
   display: grid;
-  flex: 0 0 24px;
-  min-height: 19.6px;
+  min-width: 1.75em;
+  min-height: 1.75em;
   place-items: center;
   border-radius: 99px;
   background: white;
   color: black;
-  font-size: 11.2px;
-  line-height: 14.1px;
+  font-size: var(--type-small);
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .stepHeading h3 {
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 15.12px;
+  font-size: var(--type-body);
+  font-weight: 600;
+  line-height: 1.35;
 }
 
 .stepHeading p {
-  margin-top: 1.28px;
+  grid-column: 1 / -1;
   color: var(--body);
-  font-size: 10px;
-  font-weight: 500;
-  line-height: 12.6px;
+  font-size: var(--type-small);
 }
 
-.step:nth-child(2) .stepHeading p {
-  max-width: 138.6px;
+.stepPreview {
+  display: grid;
+  justify-items: center;
+  margin-top: auto;
+  padding: 12px 12px 0;
 }
 
-.step:nth-child(3) .stepHeading p {
-  max-width: 149.1px;
-}
-
-.guideRow[data-guide="driver-icon"] .step:nth-child(2) .stepHeading p {
-  max-width: 153.3px;
-}
-
-.guideRow[data-guide="driver-icon"] .step:nth-child(3) .stepHeading p {
-  max-width: 138.6px;
-}
-
-.stepImage {
-  position: absolute;
-  margin-left: max(0px, calc((100% - 224px) / 2));
-  max-width: none;
-}
-
-.stepImage[data-illustration="passenger-sign-in"] {
-  top: 53.9px;
-  left: 44.39px;
-  width: 158.5px;
-}
-
-.stepImage[data-illustration="find-ride"] {
-  top: 57.95px;
-  left: 18.91px;
-  width: 193px;
-}
-
-.stepImage[data-illustration="ride-match"] {
-  top: 56px;
-  left: 27px;
-  width: 169px;
-}
-
-.stepImage[data-illustration="driver-sign-in"] {
-  top: 53.9px;
-  left: 45.5px;
-  width: 162.5px;
-}
-
-.stepImage[data-illustration="passenger-match"] {
-  top: 73.36px;
-  left: 46.07px;
-  width: 136.5px;
-}
-
-.stepImage[data-illustration="completed-step"] {
-  top: 70.2px;
-  left: 26.9px;
-  width: 174.5px;
+.stepPreview img {
+  width: auto;
+  height: auto;
+  max-height: 160px;
 }
 
 .banner {
@@ -530,20 +478,13 @@
 }
 
 .bannerCopy h2 {
-  max-width: 232px;
-  font-size: 20px;
-  font-weight: 600;
-  letter-spacing: -1.3px;
-  line-height: 24px;
+  max-width: 24ch;
 }
 
 .bannerCopy p {
-  max-width: 232px;
+  max-width: 42ch;
   margin-top: 8px;
   color: var(--body);
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 15px;
 }
 
 .bannerCopy .download {
@@ -566,16 +507,13 @@
   gap: 8px 32px;
   margin-top: 20px;
   color: var(--body);
-  font-size: 16px;
   font-weight: 500;
-  line-height: 20.16px;
 }
 
 .footer p {
   margin-top: 20px;
   color: #424582;
-  font-size: 12px;
-  line-height: 15px;
+  font-size: var(--type-caption);
 }
 
 @media (width < 350px) {
