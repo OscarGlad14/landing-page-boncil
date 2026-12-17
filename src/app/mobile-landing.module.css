@@ -108,9 +108,10 @@
 }
 
 .hero p {
-  max-width: 42ch;
+  max-width: min(22ch, 92%);
   margin-top: 20px;
   color: black;
+  text-wrap: balance;
 }
 
 .hero .download {
@@ -225,10 +226,11 @@
 }
 
 .benefitBody > p {
-  max-width: min(42ch, calc(100% - 24px));
-  margin: 6px auto 0;
-  color: var(--body);
+  max-width: min(23ch, 78%);
+  margin: 8px auto 0;
+  color: #595959;
   font-size: var(--type-small);
+  text-wrap: balance;
 }
 
 .benefitArt {
