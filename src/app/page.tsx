@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { BONCIL_PROTOTYPE_URL } from "./boncil-prototype";
 import MobileLanding from "./mobile-landing";
 
 const imgImage261 = "/assets/9e27bdfaba93deed.png";
@@ -38,24 +39,24 @@ const imgGroup9 = "/assets/bc9fc6c754fb6fc3.svg";
 const CARD_GRADIENT =
   "linear-gradient(180.1418519602235deg, rgb(252, 252, 252) 56.973%, rgb(150, 150, 150) 559.89%)";
 
-type ButtonProps = {
+type DownloadButtonProps = {
   className?: string;
-  label?: string;
+  label: string;
   rightIcon?: string;
   type?: "Primary" | "Secondary";
 };
 
-function Button({
+function DownloadButton({
   className,
-  label = "Button",
+  label,
   rightIcon,
   type = "Primary",
-}: ButtonProps) {
+}: DownloadButtonProps) {
   const isPrimary = type === "Primary";
 
   return (
-    <button
-      type="button"
+    <a
+      href={BONCIL_PROTOTYPE_URL}
       className={
         className ||
         `cursor-pointer border-2 border-solid flex gap-[12px] items-center justify-center px-[24px] py-[12px] relative rounded-[40px] transition-all duration-200 hover:-translate-y-0.5 hover:opacity-95 active:scale-[0.98] ${
@@ -81,7 +82,7 @@ function Button({
           />
         </span>
       )}
-    </button>
+    </a>
   );
 }
 
@@ -240,7 +241,7 @@ export default function PageFinal() {
               </a>
             </nav>
 
-            <Button label="Download Sekarang" type="Secondary" />
+            <DownloadButton label="Download Sekarang" type="Secondary" />
           </div>
         </header>
 
@@ -283,7 +284,7 @@ export default function PageFinal() {
             className="-translate-x-1/2 absolute flex gap-[40px] items-center left-[calc(50%+0.5px)] top-[375px] animate-fade-in-up [animation-delay:700ms]"
             data-node-id="32:823"
           >
-            <Button
+            <DownloadButton
               label="Download Boncil"
               rightIcon={imgAkarIconsDownload}
               type="Primary"
@@ -1712,7 +1713,7 @@ export default function PageFinal() {
               Cari tebengan searah atau tawarkan kursi kosongmu sekarang.
             </p>
             <div className="mt-[32px]">
-              <Button label="Download Boncil" rightIcon={imgAkarIconsDownload} type="Primary" />
+              <DownloadButton label="Download Boncil" rightIcon={imgAkarIconsDownload} type="Primary" />
             </div>
           </div>
 

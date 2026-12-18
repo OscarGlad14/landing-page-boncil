@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { Poppins } from "next/font/google";
 import { useState, type KeyboardEvent } from "react";
+import { BONCIL_PROTOTYPE_URL } from "./boncil-prototype";
 import styles from "./mobile-landing.module.css";
 
 const poppins = Poppins({ subsets: ["latin"], weight: ["400", "600"] });
@@ -77,14 +78,14 @@ export default function MobileLanding() {
           <a href="#beranda-mobile">
             <Image unoptimized className={styles.headerLogo} src={`${assets}/logo.webp`} alt="BonCil" width={94} height={26} />
           </a>
-          <a className={styles.headerDownload} href="#cta-banner-mobile">Download Sekarang</a>
+          <a className={styles.headerDownload} href={BONCIL_PROTOTYPE_URL}>Download Sekarang</a>
         </div>
       </header>
 
       <section className={styles.hero} id="beranda-mobile">
         <h1>Berangkat Ngampus Lebih <strong>Murah</strong> dengan <strong>Tebengan Searah</strong></h1>
         <p>Platform berbagi tumpangan motor antarmahasiswa UI. Bayar tarif hemat dan nikmati perjalanan aman yang terverifikasi SSO UI.</p>
-        <a className={styles.download} href="#cta-banner-mobile"><DownloadLabel /></a>
+        <a className={styles.download} href={BONCIL_PROTOTYPE_URL}><DownloadLabel /></a>
         <a className={styles.explore} href="#manfaat-mobile">Eksplor Lebih Lanjut</a>
         <Image
           unoptimized
@@ -112,6 +113,7 @@ export default function MobileLanding() {
               </div>
             </div>
           </article>
+          <p className={styles.priceNote}>*Harga berlaku untuk jarak tertentu</p>
 
           <article className={`${styles.benefit} ${styles.driverBenefit}`}>
             <p className={styles.benefitLabel}>Untuk Pengendara</p>
@@ -205,7 +207,7 @@ export default function MobileLanding() {
         <div className={styles.bannerCopy}>
           <h2>Siap Berangkat Ngampus dengan Lebih Murah?</h2>
           <p>{featureDescription}</p>
-          <button className={styles.download} type="button" disabled><DownloadLabel /></button>
+          <a className={styles.download} href={BONCIL_PROTOTYPE_URL}><DownloadLabel /></a>
         </div>
       </section>
 
