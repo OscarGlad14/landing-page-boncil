@@ -193,8 +193,7 @@
 
 .benefitLabel {
   display: grid;
-  min-height: 31.75px;
-  padding: 6px 12px;
+  padding: 8px 12px;
   place-items: center;
   font-size: var(--type-small);
   font-weight: 600;
@@ -388,7 +387,7 @@
 .stepHeading {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  gap: 8px;
+  gap: 4px 8px;
   align-items: flex-start;
   padding: 12px 12px 0;
 }
@@ -413,7 +412,7 @@
 }
 
 .stepHeading p {
-  grid-column: 1 / -1;
+  grid-column: 2;
   color: var(--body);
   font-size: 0.8125rem;
 }
